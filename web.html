@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My School Website</title>
+  <style>
+    /* ====== Basic Reset ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    /* ====== Header ====== */
+    header {
+      background: #004080;
+      color: white;
+      padding: 15px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      display: inline-block;
+      font-size: 24px;
+    }
+
+    nav {
+      float: right;
+    }
+
+    nav ul {
+      list-style: none;
+    }
+
+    nav ul li {
+      display: inline-block;
+      margin-left: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffcc00;
+    }
+
+    /* ====== Sections ====== */
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    #home {
+      background: url('https://via.placeholder.com/1200x400/004080/ffffff?text=School+Banner') no-repeat center center/cover;
+      color: rgb(220, 94, 94);
+      padding: 100px 20px;
+    }
+
+    #home h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    #about, #courses, #contact {
+      background: white;
+      margin: 20px auto;
+      max-width: 1000px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    #courses ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    #courses ul li {
+      background: #e6f0ff;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    #courses ul li:hover {
+      background: #cce0ff;
+    }
+
+    /* ====== Contact Form ====== */
+    form {
+      display: flex;
+      flex-direction: column;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    form input, form textarea {
+      margin: 10px 0;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    form button {
+      background: #004080;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    form button:hover {
+      background: #003366;
+    }
+
+    /* ====== Responsive ====== */
+    @media (max-width: 768px) {
+      nav {
+        float: none;
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      nav ul li {
+        display: block;
+        margin: 10px 0;
+      }
+
+      header h1 {
+        display: block;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== Header ====== -->
+  <header>
+    <h1>New Vision School</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ====== Home Section ====== -->
+  <section id="home">
+    <h2>Welcome to Our School!</h2>
+    <p>We provide quality education for a brighter future.</p>
+    
+  </section>
+
+  <!-- ====== About Section ====== -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Our school is dedicated to nurturing young minds with knowledge, creativity, and values. We aim to provide a supportive environment where students can thrive academically and personally.</p>
+  </section>
+
+  <!-- ====== Courses Section ====== -->
+  <section id="courses">
+    <h2>Our Courses</h2>
+    <ul>
+      <li>Mathematics</li>
+      <li>Science</li>
+      <li>Computer Studies</li>
+    </ul>
+  </section>
+
+  <!-- ====== Contact Section ====== -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="email" id="email" placeholder="Your Email">
+      <textarea id="message" rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <script>
+    // ====== Interactive Feature ======
+    function showWelcome() {
+      alert("Welcome to our school!");
+    }
+
+    // ====== Form Validation ======
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault(); // Prevent form from submitting normally
+
